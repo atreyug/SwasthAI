@@ -1,0 +1,2 @@
+# SwasthAI
+minor project
